@@ -13,13 +13,13 @@ main{max-width:760px;margin:0 auto;padding:18px 16px 60px}
 .bar button.on{background:var(--gold);border-color:var(--gold);color:#17283f;font-weight:700}
 section{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;margin-bottom:16px}
 h1{font-size:22px;margin:4px 0 12px}h2{font-size:17px;margin:20px 0 6px}p,li{font-size:15px}ul{padding-inline-start:20px;margin:6px 0}
-.note{color:var(--mut);font-size:13px}.en{display:none}body.lang-en .fa{display:none}body.lang-en .en{display:block}body.lang-en li.en{display:list-item}
+.note{color:var(--mut);font-size:13px}.en,.ckb{display:none}body.lang-ckb .fa,body.lang-ckb .en{display:none}body.lang-ckb .ckb{display:block}body.lang-ckb li.ckb{display:list-item}body.lang-en .fa{display:none}body.lang-en .en{display:block}body.lang-en li.en{display:list-item}
 a{color:inherit}
 </style>
 </head>
 <body>
 <main>
-<div class="bar"><button id="bf" class="on" onclick="L('fa')">فارسی</button><button id="be" onclick="L('en')">English</button></div>
+<div class="bar"><button id="bf" class="on" onclick="L('fa')">فارسی</button><button id="be" onclick="L('en')">English</button><button id="bk" onclick="L('ckb')">کوردی</button></div>
 
 <section id="privacy">
 <div class="fa">
@@ -124,6 +124,57 @@ a{color:inherit}
 <p>If this text changes materially, the date above is updated.</p>
 <p class="contact-en"></p>
 </div>
+<div class="ckb">
+<h1>تایبەتمەندی</h1>
+<p class="note">دوایین نوێکردنەوە: خەزەڵوەری ۱۴۰۵</p>
+<p>خانەحیساب بەرنامەیەکی بەڕێوەبردنی دارایی خێزانە. ئەم پەڕەیە ڕوون دەکاتەوە چ زانیارییەک دەپارێزرێت، لە کوێ، و تۆ چ دەسەڵاتێکت بەسەریدا هەیە.</p>
+<h2>چ زانیارییەک دەپارێزرێت</h2>
+<ul>
+<li><b>ئەو زانیارییانەی خۆت دەیاننووسیت:</b> مامەڵەکان، هەستی ڕۆژانە (ئارەزوومەندانە)، قەرز و داواکاری، هەژمارەکان، بودجە، قیستەکان، ئامانجەکان، خووەکان، بیرخەرەوەکان، تێبینییەکان و وێنەی وەسڵەکان.</li>
+<li><b>زانیاریی هەژمار (تەنیا ئەگەر بچیتە ژوورەوە):</b> ئیمەیڵ و وشەی نهێنی. وشەی نهێنی بە شێوەی ڕەمزکراو لای خزمەتگوزاریی چوونەژوورەوە دەمێنێتەوە و ئێمە نایبینین.</li>
+<li><b>بارودۆخی بەشداریکردن:</b> وەشانی بێبەرامبەر یان پڕۆ و بەرواری کۆتایی.</li>
+</ul>
+<h2>زانیارییەکان لە کوێ خەزن دەکرێن</h2>
+<ul>
+<li><b>لەسەر ئامێری تۆ:</b> هەموو زانیارییەکان سەرەتا لە بیرگەی وێبگەڕ/بەرنامەی هەمان ئامێر خەزن دەکرێن. بەبێ چوونە ناو هەژمار، هیچ زانیارییەک لە ئامێری تۆ ناچێتە دەرەوە.</li>
+<li><b>لەسەر سێرڤەر (تەنیا بە چوونە ناو هەژمار و وەشانی پڕۆ):</b> کۆپییەکی هاوکاتکراو لەسەر بنکەدراوەی Supabase لە لەندەن (ناوچەی eu-west-2) دەهێڵرێتەوە. یاساکانی دەستپێگەیشتن وا ڕێکخراون کە هەر بەکارهێنەرێک تەنیا زانیارییەکانی خۆی ببینێت.</li>
+</ul>
+<h2>دەفتەری هاوبەشی خێزان (ئارەزوومەندانە)</h2>
+<ul>
+<li>ئەگەر دەفتەری هاوبەش دروست بکەیت یان پێوەی بپەیوەست بیت، هەموو ئەندامان هەموو مامەڵە و وەسڵ و زانیارییەکانی ئەو دەفتەرە دەبینن و دەتوانن تۆماریان بکەن. ئەندامان ئیمەیڵی یەکتریش دەبینن. هەستی ڕۆژانەی تۆ تەنیا ئەو کاتە بۆ ئەندامان پیشان دەدرێت کە خۆت بژاردەی پیشاندان بکەیتەوە.</li>
+<li>بەڕێوەبەری دەفتەر دەتوانێت ئەندامان بسڕێتەوە یان دەفتەرەکە بسڕێتەوە. ئەگەر بەڕێوەبەر هەژمارەکەی بسڕێتەوە، دەفتەرەکە دەسڕێتەوە.</li>
+<li>زانیارییەکانی دەفتەری هاوبەش لەسەر ئامێری هەر ئەندامێکیش دەمێننەوە.</li>
+</ul>
+<h2>خزمەتگوزارییەکانی تر کە تێوەگلاون</h2>
+<ul>
+<li><b>Supabase:</b> چوونەژوورەوە بۆ هەژمار و بنکەدراوە.</li>
+<li><b>GitHub Pages:</b> میوانداریی فایلەکانی بەرنامە. ڕەنگە ناونیشانی IPی تۆ لە تۆمارەکانی خۆیدا تۆمار بکات.</li>
+<li><b>Google Fonts:</b> وەرگرتنی فۆنت. ڕەنگە ناونیشانی IPی تۆ ببینێت.</li>
+<li><b>تەنیا کاتێک خۆت دەیگوشیت:</b> ئامرازی خوێندنەوەی وەسڵ (لە jsDelivr بار دەکرێت)، نوێکردنەوەی نرخی دراو (لە open.er-api.com)، و تۆمارکردنی دەنگی (لەلایەن خزمەتگوزاریی گفتاری وێبگەڕ یان سیستەمی کارپێکردنی تۆوە، بۆ نموونە ئەپڵ یان گووگڵ).</li>
+</ul>
+<h2>ئەو کارانەی ناکەین</h2>
+<ul>
+<li>ڕیکلام پیشان نادەین و ئامرازی ئامار و شوێنکەوتنی ڕەفتاری بەکارهێنەرمان نییە.</li>
+<li>زانیارییەکانت نافرۆشین و بۆ ڕیکلام نایدەین بە کەس.</li>
+</ul>
+<h2>ئاسایش</h2>
+<ul>
+<li>پەیوەندی لەگەڵ سێرڤەر بە HTTPS ە.</li>
+<li>«قفڵی بەرنامە» تەنیا پەڕەی بەرنامەکە دادەپۆشێت و زانیارییەکانی سەر ئامێرەکە ڕەمزنووس ناکات.</li>
+<li>هیچ سیستەمێک بە تەواوی بێمەترسی نییە. پێشنیار دەکەین هەر ماوەیەک یەدەگی زانیارییەکانت بگریت (بەشی «زیاتر»).</li>
+</ul>
+<h2>دەسەڵاتەکانی تۆ</h2>
+<ul>
+<li><b>بینین و وەرگرتنی کۆپی:</b> دەرچووی CSV و یەدەگ لە بەشی «زیاتر».</li>
+<li><b>سڕینەوەی زانیاریی ئامێر:</b> «زیاتر ← تایبەتمەندی و داتاکان ← سڕینەوەی داتاکانی ئەم ئامێرە».</li>
+<li><b>سڕینەوەی هەژمار و زانیاریی ئەبری:</b> «زیاتر ← تایبەتمەندی و داتاکان ← سڕینەوەی هەژمار». هەموو زانیاریی ئەبری و ئیمەیڵەکەت بۆ هەمیشە دەسڕێنەوە.</li>
+</ul>
+<h2>منداڵان</h2>
+<p>ئەم بەرنامەیە بۆ کەسانی خوار ۱۶ ساڵ دانەڕێژراوە.</p>
+<h2>گۆڕانکارییەکان</h2>
+<p>ئەگەر ئەم دەقە گۆڕانکارییەکی گرنگ بکات، بەرواری سەرەوەی پەڕەکە نوێ دەکرێتەوە.</p>
+<p class="contact-ckb"></p>
+</div>
 </section>
 
 <section id="terms">
@@ -153,13 +204,26 @@ a{color:inherit}
 <li><b>Changes and ending.</b> Features or these terms may change. You can delete your account at any time.</li>
 </ul>
 </div>
+<div class="ckb">
+<h1>مەرجەکانی بەکارهێنان</h1>
+<ul>
+<li><b>ئامرازێکی یارمەتیدەرە، نەک ڕاوێژ.</b> خانەحیساب بۆ تۆمارکردن و بینینی بارودۆخی داراییە و جێگرەوەی ڕاوێژکاری دارایی، ژمێریار، یاسایی یان باجی نییە.</li>
+<li><b>دروستیی ژمارەکان.</b> بڕ بە پیت، گۆڕینی دراو و نرخەکان ڕەنگە هەڵە یان کۆن بن. بۆ کاری فەرمی (چێک، گرێبەست، فاکتووری فەرمی) خۆت دووبارە بیپشکنە.</li>
+<li><b>یەدەگگرتن.</b> بەرپرسیارێتیی هێشتنەوەی کۆپیی یەدەگی زانیارییەکانت لەسەر خۆتە. بەردەستبوونی هەمیشەیی خزمەتگوزاریی ئەبری گەرەنتی ناکرێت.</li>
+<li><b>هەژمار.</b> وشەی نهێنی بشارەوە. هەر کارێک بە هەژماری تۆ ئەنجام بدرێت، لەسەر ئەستۆی تۆیە.</li>
+<li><b>وەشانی پڕۆ.</b> بە کۆدی چالاککردن بۆ ماوەیەکی دیاریکراو چالاک دەبێت. هەر کۆدێک تەنیا یەک جار بەکاردێت. مەرجەکانی گەڕاندنەوەی پارە لە کاتی کڕین ڕادەگەیەنرێن.</li>
+<li><b>بەکارهێنانی ڕێگەپێدراو.</b> بەرنامەکە بۆ کاری نایاسایی یان زیانگەیاندن بە خزمەتگوزارییەکە بەکار مەهێنە.</li>
+<li><b>«وەک خۆی».</b> بەو ڕادەیەی یاسا ڕێگە دەدات، بەرنامەکە بەبێ گەرەنتی دابین دەکرێت و دروستکەر بەرپرسیار نییە لە زیانی لە هەڵە یان وەستانی خزمەتگوزارییەوە.</li>
+<li><b>گۆڕان و کۆتایی.</b> ڕەنگە تایبەتمەندییەکان یان ئەم مەرجانە بگۆڕدرێن. دەتوانیت هەر کاتێک هەژمارەکەت بسڕیتەوە.</li>
+</ul>
+</div>
 </section>
 </main>
 <script>
 const TG='https://t.me/Azad_gholami',WA='https://wa.me/qr/HJUIPPJQK7OTF1';
-function L(l){document.body.classList.toggle('lang-en',l=='en');document.documentElement.lang=l;document.documentElement.dir=l=='en'?'ltr':'rtl';document.getElementById('bf').className=l=='fa'?'on':'';document.getElementById('be').className=l=='en'?'on':'';try{localStorage.setItem('kh_pl',l)}catch(e){}}
-document.querySelector('.contact-fa').innerHTML='تماس: <a href="'+TG+'">تلگرام</a> • <a href="'+WA+'">واتساپ</a>';document.querySelector('.contact-en').innerHTML='Contact: <a href="'+TG+'">Telegram</a> • <a href="'+WA+'">WhatsApp</a>';
-let l0='fa';try{l0=localStorage.getItem('kh_pl')||((navigator.language||'').startsWith('fa')?'fa':'en')}catch(e){}L(l0);
+function L(l){document.body.classList.toggle('lang-en',l=='en');document.body.classList.toggle('lang-ckb',l=='ckb');document.documentElement.lang=l;document.documentElement.dir=l=='en'?'ltr':'rtl';document.getElementById('bf').className=l=='fa'?'on':'';document.getElementById('be').className=l=='en'?'on':'';document.getElementById('bk').className=l=='ckb'?'on':'';try{localStorage.setItem('kh_pl',l)}catch(e){}}
+document.querySelector('.contact-fa').innerHTML='تماس: <a href="'+TG+'">تلگرام</a> • <a href="'+WA+'">واتساپ</a>';document.querySelector('.contact-ckb').innerHTML='پەیوەندی: <a href="'+TG+'">تێلێگرام</a> • <a href="'+WA+'">واتسئاپ</a>';document.querySelector('.contact-en').innerHTML='Contact: <a href="'+TG+'">Telegram</a> • <a href="'+WA+'">WhatsApp</a>';
+let l0='fa';try{l0=localStorage.getItem('kh_pl')||((navigator.language||'').startsWith('fa')?'fa':/^(ckb|ku)/.test(navigator.language||'')?'ckb':'en')}catch(e){}L(l0);
 </script>
 </body>
 </html>
