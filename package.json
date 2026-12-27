@@ -1,17 +1,21 @@
 {
-  "name": "khanehesab-family-finance",
+  "name": "khanehesab-app",
   "version": "1.0.0",
   "private": true,
-  "description": "KhaneHesab family finance PWA and Capacitor wrapper",
+  "description": "خانه‌حساب — مدیریت مالی خانواده (بستهٔ اندروید با Capacitor)",
   "scripts": {
-    "cap:sync": "npx cap sync",
-    "cap:android": "npx cap add android",
-    "cap:ios": "npx cap add ios"
+    "build:web": "node scripts/build-web.js"
   },
   "dependencies": {
-    "@capacitor/core": "^7.0.0"
+    "@capacitor/android": "^8.0.0",
+    "@capacitor/app": "^8.0.0",
+    "@capacitor/core": "^8.0.0",
+    "@capacitor/filesystem": "^8.0.0",
+    "@capacitor/share": "^8.0.0",
+    "@capacitor/splash-screen": "^8.0.0"
   },
   "devDependencies": {
-    "@capacitor/cli": "^7.0.0"
+    "@capacitor/assets": "^3.0.5",
+    "@capacitor/cli": "^8.0.0"
   }
 }

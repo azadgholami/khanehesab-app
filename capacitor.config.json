@@ -1,8 +1,16 @@
 {
-  "appId": "com.khanehesab.familyfinance",
-  "appName": "KhaneHesab",
-  "webDir": ".",
-  "server": {
-    "androidScheme": "https"
+  "appId": "com.azadgholami.khanehesab",
+  "appName": "خانه‌حساب",
+  "webDir": "www",
+  "backgroundColor": "#17283f",
+  "android": {
+    "allowMixedContent": false
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 700,
+      "backgroundColor": "#17283f",
+      "showSpinner": false
+    }
   }
 }
